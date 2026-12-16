@@ -1,3 +1,18 @@
+"""
+Build all result tables / figures for the paper from results/.
+
+Outputs (in paper_outputs/):
+  table1_main.tex        main results: macro-F1 / accuracy (mean ± std over seeds), tokens, time
+  table2_stability.tex   random vs dynamic: std / min / max of macro-F1 across support-set seeds
+  table3_perclass.tex    per-class F1 of zero-shot and the best config of each method
+  h1_bootstrap.txt       paired bootstrap 95% CI of (dynamic - random) macro-F1, per k
+  fig1_budget.pdf/.png   macro-F1 vs label budget (zero-shot, prompting, LoRA)
+  samples.txt            randomly sampled predictions (incl. errors) for the Analysis section
+
+Usage:
+  python score.py
+Seed for bootstrap and sampling: 0. Only rows with split == "test" are used.
+"""
 import json, os
 import numpy as np
 import pandas as pd

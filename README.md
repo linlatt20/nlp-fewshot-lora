@@ -1,6 +1,6 @@
 # Few-Shot Prompting vs. LoRA under Small Label Budgets
 
-Code for the HW2 paper *Evaluating the Limits of Few-Shot Prompting and Adaptation in Resource-Scarce Specialized Domains* (CSE4057, Hanyang University).
+Code for the paper *Few-Shot Prompting versus LoRA for Sentence Classification in Biomedical Abstracts under Small Label Budgets* (CSE4057, Hanyang University).
 
 We compare zero-shot prompting, random few-shot prompting, dynamic (retrieved) few-shot prompting, and LoRA for sentence-level section classification on PubMed 200k RCT (20k version), using Qwen2.5-3B-Instruct.
 
